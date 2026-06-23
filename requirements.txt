@@ -1,0 +1,4 @@
+pynput
+pyperclip
+cryptography
+pywin32
